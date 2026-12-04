@@ -1,5 +1,7 @@
 # Ledgerline: personal ledger in Dart
 
+[![CI](https://github.com/wilo101/ledgerline-dart-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/wilo101/ledgerline-dart-cli/actions/workflows/ci.yml)
+
 A command-line ledger written in **Dart** with its **own small HTTP service** (shelf, JSON-file storage). It is standalone: no other service or repo is needed.
 
 **Tech:** Dart, command-line tool, args (CommandRunner with sub-commands), shelf, shelf_router, REST API design, API-key auth, JSON-file storage, CSV import and export, budgets, recurring rules, unit tests, `dart compile exe` for a single native binary.
@@ -70,7 +72,7 @@ test/                   dates, csv, budgets, recurring, store, service
 ```
 
 ## Honest status
-Written without running it. Run `dart analyze` and `dart test` first. Money is stored as doubles, which is fine for a small personal tool. A real finance app should use integer cents.
+CI runs `dart analyze` and `dart test` on every push and pull request, and both pass on the main branch. It has not been tried against a real bank export beyond the test CSV fixtures. Money is stored as doubles, which is fine for a small personal tool. A real finance app should use integer cents.
 
 ## Screens
 ![ledgerline-1-cli](docs/ledgerline-1-cli.jpg)
